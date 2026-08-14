@@ -1,0 +1,7 @@
+---
+description: Usar el MCP de NotebookLM para preguntas ancladas a fuentes, no conocimiento general
+globs:
+alwaysApply: false
+---
+
+Cuando el usuario pida consultar NotebookLM, citar documentos de un notebook o generar contenido Studio, usa las herramientas MCP `notebooklm` de `.cursor/mcp.json`. No respondas como si hubieras leído el notebook si las herramientas no están disponibles o `server_health` no reporta autenticación.
